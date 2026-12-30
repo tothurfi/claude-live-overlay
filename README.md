@@ -1,1 +1,0 @@
-# claude-live-overlay
