@@ -1,0 +1,11 @@
+{
+  "name": "levi-mods",
+  "owner": { "name": "levi" },
+  "plugins": [
+    {
+      "name": "live-overlay",
+      "source": "./live-overlay",
+      "description": "Mindig felül lévő mini ablak: mit csinál a Claude, és hol tart a checklist"
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "name": "live-overlay",
+  "version": "0.2.3",
+  "description": "Mindig felül lévő mini ablak: mit csinál a Claude, és hol tart a checklist",
+  "author": { "name": "levi" }
+}
